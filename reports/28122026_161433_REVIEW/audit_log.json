@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2026-12-28T16:14:32",
+    "scenario": "custom_review",
+    "guard_status": "safe",
+    "prompt_version": "review_v2",
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 3719.2,
+    "tokens": 624,
+    "json_valid": true,
+    "retries": 0,
+    "syntax_ok": true,
+    "qa_passed": 0,
+    "qa_total": 9,
+    "decision": "Fix"
+  },
+  {
+    "timestamp": "2026-12-28T16:14:33",
+    "scenario": "custom_review",
+    "guard_status": "safe",
+    "prompt_version": "review_v2",
+    "model": "openai/gpt-oss-120b",
+    "latency_ms": 1289.5,
+    "tokens": 1058,
+    "json_valid": true,
+    "retries": 0,
+    "syntax_ok": true,
+    "qa_passed": 0,
+    "qa_total": 9,
+    "decision": "Fix"
+  }
+]
